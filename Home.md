@@ -117,7 +117,7 @@ public static BankAccount loginAccount() {
 
 Here’s the login screen after a successful login:
 
-![](https://cdn.hashnode.com/res/hashnode/image/upload/v1746252979248/59c608fb-512b-4657-8b1c-b61599fd3c01.png align="left")
+![](https://raw.githubusercontent.com/Rehancodecraft/Banking-System/refs/heads/main/Images/Login.png)
 
 *Logging in with full name and password, followed by a success message*
 
@@ -241,7 +241,7 @@ The `withdraw()` method checks the balance before allowing withdrawals, showing 
 
 Here’s what happens when a user tries to withdraw too much:
 
-![](https://cdn.hashnode.com/res/hashnode/image/upload/v1746253132705/4ef22138-b6d8-41d8-99c8-7dc46677faf0.png align="left")
+![](https://raw.githubusercontent.com/Rehancodecraft/Banking-System/refs/heads/main/Images/WithdrawError.png)
 
 *Error message when trying to withdraw more than the available balance*
 
@@ -292,7 +292,7 @@ After depositing money, the Bank Account System displays a receipt with the user
 
 Here’s a deposit receipt:
 
-![](https://cdn.hashnode.com/res/hashnode/image/upload/v1746253161189/b06a1f22-9875-49b1-b9ab-43b157dafeb8.png align="left")
+![](https://raw.githubusercontent.com/Rehancodecraft/Banking-System/refs/heads/main/Images/Deposit.png)
 
 *Deposit receipt with formatted ASCII borders and timestamp*
 
