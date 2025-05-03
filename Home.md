@@ -353,7 +353,7 @@ The “Check Balance” option displays account details in a neat format, reflec
 
 Here’s the account details screen:
 
-![](https://cdn.hashnode.com/res/hashnode/image/upload/v1746253853482/faf315c0-8aad-4957-a159-209565f769c6.png align="left")
+![](https://raw.githubusercontent.com/Rehancodecraft/Banking-System/refs/heads/main/Images/Display.png)
 
 *Account details displayed after checking balance*
 
